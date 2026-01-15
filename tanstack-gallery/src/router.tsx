@@ -8,7 +8,7 @@ export const getRouter = () => {
   const router = createRouter({
     routeTree,
     context: {},
-
+    basePath: '/tanstack',
     scrollRestoration: true,
     defaultPreloadStaleTime: 0,
   })
